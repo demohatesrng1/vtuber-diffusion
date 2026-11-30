@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!-- Landing page: choose between the VRM avatar and the diffusion model. -->
+<!-- The selected background is passed to the next page as ?background=name. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vtuber diffusion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <p>vtuber diffusion</p>
+    </header>
+
+    <form method="get">
+        <main>
+            <h1>choose your mode</h1>
+
+            <div class="options">
+                <button class="option" type="submit" formaction="vrm.html">
+                    <span class="name">load vrm</span>
+                    <span class="about">use your own vrm model, tracked from your camera</span>
+                </button>
+
+                <button class="option" type="submit" formaction="diffusion.html">
+                    <span class="name">diffusion model</span>
+                    <span class="about">use a diffusion model to create your character</span>
+                </button>
+            </div>
+        </main>
+
+        <fieldset class="backgrounds">
+            <legend>background</legend>
+
+            <label>
+                <input type="radio" name="background" value="plain" id="bg-plain" checked>
+                <span>plain</span>
+            </label>
+            <label>
+                <input type="radio" name="background" value="mist" id="bg-mist">
+                <span>mist</span>
+            </label>
+            <label>
+                <input type="radio" name="background" value="grid" id="bg-grid">
+                <span>grid</span>
+            </label>
+            <label>
+                <input type="radio" name="background" value="night" id="bg-night">
+                <span>night</span>
+            </label>
+            <label>
+                <input type="radio" name="background" value="camera" id="bg-camera">
+                <span>camera</span>
+            </label>
+
+            <p class="camera-note">your camera will be the background on the next page</p>
+        </fieldset>
+    </form>
+
+</body>
+</html>
